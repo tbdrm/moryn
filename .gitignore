@@ -1,0 +1,229 @@
+# === Operating System Files ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# === IDEs and Editors ===
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# === Go Backend ===
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# Test binary and coverage
+*.test
+*.out
+coverage.txt
+coverage.html
+*.coverprofile
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency directories
+vendor/
+
+# Go build cache
+.cache/
+
+# Generated code
+*.pb.go
+*.pb.gw.go
+*_gen.go
+api/gen/
+internal/gen/
+
+# Air live reload
+tmp/
+
+# === Frontend (Vue.js/Node.js) ===
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Production builds
+dist/
+dist-ssr/
+build/
+.nuxt/
+.next/
+.output/
+.vite/
+.turbo/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Environment and configuration
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Package manager lock files (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# === Database ===
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Database dumps
+*.sql
+*.dump
+
+# === Kubernetes and Deployment ===
+# Secrets and sensitive configs
+secrets/
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+kubeconfig
+.kubeconfig
+
+# Helm
+charts/*.tgz
+.helm/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# === Docker ===
+# Docker volumes
+.docker/
+docker-compose.override.yml
+
+# === Logs ===
+logs/
+*.log
+log/
+
+# === Temporary and Build Artifacts ===
+tmp/
+temp/
+.tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+
+# === Security and Credentials ===
+# SSH keys
+id_rsa
+id_rsa.pub
+*.pem
+*.key
+
+# API keys and tokens
+.secrets
+secrets.yml
+credentials.json
+
+# === Protocol Buffers ===
+# Generated files (keep source .proto files)
+*.pb.go
+*_grpc.pb.go
+*.swagger.json
+*.openapi.json
+
+# === Monitoring and Profiling ===
+# Profiling data
+*.prof
+*.pprof
+*.trace
+
+# Prometheus
+prometheus/data/
+
+# === Miscellaneous ===
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Certificates
+*.crt
+*.cer
+*.der
+
+# Documentation builds (keep source docs)
+docs/_build/
+site/
+
+# Project specific generated files
+*_generated.go
+mock_*.go
+
+# Local development overrides
+.local/
+local/
+.override/
